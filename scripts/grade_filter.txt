@@ -1,0 +1,1 @@
+eq=contrast=0.93:saturation=0.95:gamma=1.10,colorbalance=rs=0.015:bs=-0.015:rm=0.03:gm=-0.005:bm=-0.025:rh=0.01:bh=-0.015,curves=all='0/0.012 0.25/0.29 0.5/0.56 0.8/0.84 1/0.98'
